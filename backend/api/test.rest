@@ -1,0 +1,15 @@
+POST http://localhost:8000/api/transactions/
+Content-Type: application/json
+
+{
+    "text": "Salaire Août",
+    "amount": 2000.00
+}
+
+###
+
+GET http://localhost:8000/api/transactions/
+
+###
+
+DELETE http://127.0.0.1:8000/api/transactions/c6f704c7-e7d0-4a79-b92d-65fde7f4a356/
